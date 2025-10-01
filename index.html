@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pameran Batik Indonesia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Navigation -->
+  <nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#home" class="text-2xl font-bold text-indigo-900">Batik Nusantara</a>
+      <ul class="flex space-x-8 text-indigo-900 font-semibold">
+        <li><a href="#home" class="hover:text-indigo-700 transition">Home</a></li>
+        <li><a href="#tentang" class="hover:text-indigo-700 transition">Tentang Batik Indonesia</a></li>
+        <li><a href="#sejarah" class="hover:text-indigo-700 transition">Sejarah Batik Indonesia</a></li>
+        <li><a href="#galeri" class="hover:text-indigo-700 transition">Galeri</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Banner Slider -->
+  <section id="home" class="relative overflow-hidden h-96">
+    <div class="swiper-container h-full">
+      <div class="swiper-wrapper h-full">
+        <div class="swiper-slide bg-indigo-900 flex items-center justify-center text-white px-10">
+          <div class="max-w-xl text-center">
+            <h1 class="text-4xl font-extrabold mb-4">Keindahan Batik Indonesia</h1>
+            <p class="text-lg">Jelajahi koleksi batik tradisional dan modern dari seluruh nusantara.</p>
+          </div>
+        </div>
+        <div class="swiper-slide bg-indigo-700 flex items-center justify-center text-white px-10">
+          <div class="max-w-xl text-center">
+            <h1 class="text-4xl font-extrabold mb-4">Motif singa barong</h1>
+            <p class="text-lg">Motif yang menggambarkan keseimbangan dan keindahan alam.</p>
+          </div>
+        </div>
+        <div class="swiper-slide bg-indigo-800 flex items-center justify-center text-white px-10">
+          <div class="max-w-xl text-center">
+            <h1 class="text-4xl font-extrabold mb-4">Galeri Batik Eksklusif</h1>
+            <p class="text-lg">Foto-foto batik pilihan dengan detail motif yang menawan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang Batik Indonesia -->
+  <section id="tentang" class="container mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6">Tentang Batik Indonesia</h2>
+    <p class="max-w-3xl text-lg leading-relaxed text-gray-700">
+      Batik adalah seni tekstil tradisional Indonesia yang memiliki keunikan dan nilai budaya tinggi. Motif-motif batik menggambarkan filosofi, cerita, dan identitas daerah.
+    </p>
+  </section>
+
+  <!-- Sejarah Batik Indonesia -->
+  <section id="sejarah" class="bg-indigo-50 py-16">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-indigo-900 mb-6">Sejarah Batik Indonesia</h2>
+      <p class="max-w-3xl text-lg leading-relaxed text-gray-700">
+        Batik telah ada sejak ratusan tahun lalu, berkembang dari seni rakyat hingga menjadi simbol kebanggaan nasional. Teknik pewarnaan khas dan corak motif khas tiap daerah menjadikan batik unik dan tak tergantikan.
+      </p>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri" class="container mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6">Galeri Batik Indonesia</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+      <!-- Each item will link to a product page, here just anchors for demo -->
+      <a href="#batik-sekar-jagad" class="block group overflow-hidden rounded-lg shadow-lg bg-white hover:shadow-2xl transition">
+        <img src="1a.jpg" />
+        <div class="p-4">
+          <h3 class="text-indigo-900 font-semibold text-lg">Batik Kawung</h3>
+          <p class="text-gray-600 text-sm mt-1">Batik Kawung merupakan salah satu motif batik tertua di Nusantara. Banyak sumber menyebutkan motif ini sudah dikenal sejak abad ke-9 Masehi, bahkan ditemukan pada relief Candi di Jawa. Kawung dipercaya berkembang di lingkungan Keraton Yogyakarta, sehingga pada masa lalu motif ini tergolong motif larangan, hanya boleh dikenakan oleh raja dan keluarga kerajaan..</p>
+        </div>
+      </a>
+      <a href="#batik-parang" class="block group overflow-hidden rounded-lg shadow-lg bg-white hover:shadow-2xl transition">
+        <img src="2b.jpg" alt="Batik Parang" class="w-full h-48 object-cover group-hover:scale-105 transition-transform" />
+        <div class="p-4">
+          <h3 class="text-indigo-900 font-semibold text-lg">Batik Singa Barong</h3>
+          <p class="text-gray-600 text-sm mt-1">melambangkan kekuatan, kewibawaan, dan kesatuan dari berbagai unsur budaya (India, Cina, Arab, dan lokal Jawa) → mencerminkan sifat kosmopolitan Kesultanan Cirebon.
+
+Ciri khas: detail rumit dengan warna sogan (cokelat tua, hitam, putih), kadang dipadukan dengan warna cerah ala batik Cirebon..</p>
+        </div>
+      </a>
+      <a href="#batik-kawung" class="block group overflow-hidden rounded-lg shadow-lg bg-white hover:shadow-2xl transition">
+        <img src="3c.png" />
+        <div class="p-4">
+          <h3 class="text-indigo-900 font-semibold text-lg">Batik Wayang</h3>
+          <p class="text-gray-600 text-sm mt-1">Batik Wayang adalah jenis motif batik yang terinspirasi dari tokoh-tokoh pewayangan, terutama wayang kulit yang berkembang di Jawa. Motif ini biasanya memadukan unsur budaya batik dengan ikonografi wayang, sehingga tampak unik, penuh makna filosofis, dan memiliki nilai seni tinggi.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Single 
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-indigo-900 text-white text-center py-6 mt-20">
+    <p>&copy; 2025 Pameran Batik Indonesia. All rights reserved.</p>
+  </footer>
+
+  <-- SwiperJS CDN for slider -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+  />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper(".swiper-container", {
+      loop: true,
+      autoplay: { delay: 4000, disableOnInteraction: false },
+      effect: "fade",
+      fadeEffect: { crossFade: true },
+    });
+  </script>
+
+</body>
+</html>
